@@ -4,28 +4,157 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Masset 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #071113;
+      --card: #101c20;
+      --text: #f4f7f7;
+      --muted: #a9b7ba;
+      --line: #234044;
+      --accent: #5fcbbb;
+      --warn: #f26875;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 10%, rgba(95, 203, 187, 0.18), transparent 34rem),
+        radial-gradient(circle at 84% 4%, rgba(82, 126, 220, 0.16), transparent 30rem),
+        var(--bg);
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+    header { margin-bottom: 28px; }
+    .eyebrow {
+      display: inline-flex;
+      padding: 6px 12px;
+      border: 1px solid rgba(95, 203, 187, 0.42);
+      border-radius: 999px;
+      color: #a7f1e3;
+      background: rgba(95, 203, 187, 0.12);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 18px 0 10px;
+      font-size: clamp(34px, 7vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      line-height: 1.35;
+    }
+    p { margin: 0 0 12px; color: var(--muted); }
+    ul { margin: 10px 0 0; padding-left: 22px; color: var(--muted); }
+    li { margin: 8px 0; }
+    a { color: #95eadc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .updated { color: var(--muted); }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    section {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px;
+      background: rgba(16, 28, 32, 0.86);
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
+    }
+    .note {
+      border-color: rgba(95, 203, 187, 0.42);
+      background: rgba(95, 203, 187, 0.10);
+    }
+    .warning { color: #ffc0c6; }
+    footer {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
   <main>
-    <h1>Masset 隐私政策</h1>
-    <p>生效日期：2026 年 7 月 30 日</p>
+    <header>
+      <span class="eyebrow">Privacy Policy</span>
+      <h1>Masset 隐私政策</h1>
+      <p class="updated">生效日期：2026 年 7 月 30 日</p>
+      <p>Masset 是一款本地优先的资产记录与组合概览工具。我们重视你的隐私，并尽量减少不必要的数据传输。</p>
+    </header>
 
-    <h2>概述</h2>
-    <p>Masset 重视你的隐私。本政策说明我们如何处理与你使用本应用有关的信息。</p>
+    <div class="grid">
+      <section class="note">
+        <h2>本地优先</h2>
+        <p>当前 iOS 版本无需注册账号即可使用本地核心功能。你主动记录的资产数据默认保存在当前设备本地，不会通过 Masset 账号同步到云端，也不会用于广告追踪。</p>
+      </section>
 
-    <h2>信息处理</h2>
-    <p>请依据应用的真实情况填写：Masset 不要求创建账户。你的资产记录默认保存在你的设备本地。</p>
+      <section>
+        <h2>我们在设备本地保存的数据</h2>
+        <p>Masset 会在你的设备本地保存你主动记录的信息，用于在应用内展示资产概览、资产分布、分类列表和资产快照。</p>
+        <ul>
+          <li>资产名称、资产代码、市场、数量、成本、现价、币种和资产分类。</li>
+          <li>股票、基金、银行理财、自定义资产和负债等资产记录。</li>
+          <li>资产快照记录，例如日期、总资产、总负债和净资产。</li>
+          <li>本地昵称、示例数据状态等仅用于本机展示的偏好信息。</li>
+        </ul>
+      </section>
 
-    <h2>第三方服务</h2>
-    <p>请依据实际情况填写：如应用使用第三方行情、统计、崩溃分析或订阅服务，应在此说明对应服务及其数据处理方式。</p>
+      <section>
+        <h2>行情、搜索和汇率请求</h2>
+        <p>当你搜索资产、刷新行情或刷新汇率时，Masset 可能会向行情服务发送完成当次请求所必要的信息，例如搜索关键词、资产代码、市场类型或汇率请求。行情服务会返回价格、币种、涨跌幅等展示所需数据。</p>
+        <p>Masset 的生产行情网关仅将这些信息用于完成当次搜索、行情或汇率请求。生产网关不在云端保存搜索关键词、资产代码、IP 地址或请求日志，也不将这些请求用于用户画像、广告追踪或历史分析。请求处理完成后，相关请求信息即被丢弃。</p>
+      </section>
 
-    <h2>联系我们</h2>
-    <p>
-      隐私相关问题请联系：
-      <a href="mailto:364473986@qq.com">364473986@qq.com</a>
-    </p>
+      <section>
+        <h2>会员和订阅</h2>
+        <p>Masset 的会员订阅由 Apple StoreKit 处理。购买、续订、退款和订阅管理由 Apple 提供。Masset 会读取当前设备可用的订阅权益状态，用于在应用内展示会员状态和权益入口。</p>
+      </section>
 
-    <p><a href="./support.html">支持页面</a></p>
+      <section>
+        <h2>我们不会做的事情</h2>
+        <ul>
+          <li>当前 iOS 版本不包含第三方广告 SDK。</li>
+          <li>不进行跨 App 或跨网站追踪。</li>
+          <li>不出售你的资产记录。</li>
+          <li>不提供证券交易、资金托管、银行账户聚合、贷款、保险销售或投资顾问服务。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>支持请求和主动联系</h2>
+        <p>如果你通过支持邮箱主动联系我们，你提供的邮箱、问题描述、截图或其他说明将仅用于回复和排查问题。请不要在支持邮件中发送不必要的敏感信息。</p>
+        <p>支持邮箱：<a href="mailto:364473986@qq.com">364473986@qq.com</a></p>
+      </section>
+
+      <section>
+        <h2>数据保留和删除</h2>
+        <p>当前 iOS 版本的资产记录保存在设备本地。你可以在应用内删除资产记录和本地数据，也可以通过卸载应用删除设备上的 Masset 本地数据。</p>
+        <p>Masset 不在云端保存你的资产记录、搜索关键词、资产代码、IP 地址或行情请求日志。如果你曾通过支持渠道联系我们，可以通过支持邮箱请求删除你主动提交的支持沟通信息。</p>
+      </section>
+
+      <section>
+        <h2>重要说明</h2>
+        <p class="warning">Masset 仅用于个人资产记录和组合概览。应用内展示的行情、汇率或价格信息仅用于资产记录辅助，不构成投资建议，也不保证实时性或准确性。</p>
+      </section>
+
+      <section>
+        <h2>联系我们</h2>
+        <p>隐私相关问题请联系：<a href="mailto:364473986@qq.com">364473986@qq.com</a></p>
+        <p><a href="./support.html">前往 Masset 支持页面</a></p>
+      </section>
+    </div>
+
+    <footer>
+      <p>© 2026 Daniel Wu. All rights reserved.</p>
+    </footer>
   </main>
 </body>
 </html>
